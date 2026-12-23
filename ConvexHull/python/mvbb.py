@@ -12,8 +12,9 @@ coloredlogs.install(level=LOG_LEVEL, logger=logger)
 
 class Quality:
 
-    def __init__(self, graspPointCloudPath, objectPointCloudPath, transformationFile):
-        self.graspPointCloudPath = graspPointCloudPath
+    def __init__(self, firstGraspPointCloudPath, secondGraspPointCloudPath,objectPointCloudPath, transformationFile):
+        self.firstGraspPointCloudPath = firstGraspPointCloudPath
+        self.secondGraspPointCloudPath = secondGraspPointCloudPath
         self.objectPointCloudPath = objectPointCloudPath
         self.transformationFile = transformationFile
 
